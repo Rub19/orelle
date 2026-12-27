@@ -1,6 +1,6 @@
 <!-- ░░ HEADER ░░ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:38BDF8,100:0d1117&height=110&section=header" width="100%" />
+  <img src="docs/readme/wave-haut.svg" width="100%" />
 
   <p>
     <img src="resources/brand/png/wordmark-dark-800.png" alt="Orelle" width="320" />
@@ -8,20 +8,20 @@
 
   <p><strong>Couche d'expérience desktop premium pour Windows 11 — Dock, Launcher, Widgets, Centre de contrôle, Fichiers &amp; Moniteur</strong></p>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1400&color=38BDF8&center=true&vCenter=true&width=480&lines=Une+meilleure+fenetre+sur+Windows+11;Reversible%2C+sans+droits+administrateur;Dock+%7C+Launcher+%7C+Mission+Control+%7C+Automatisations" alt="Orelle" />
+  <img src="docs/readme/texte.svg" alt="Orelle" />
 
   <br/><br/>
 
   <p>
     <a href="https://github.com/Rub19/orelle/releases">
-      <img src="https://img.shields.io/badge/Releases-Télécharger-0d1117?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=161b22" alt="Releases" />
+      <img src="docs/readme/badge-1.svg" alt="Releases" />
     </a>
-    <img src="https://img.shields.io/badge/Windows-11-0d1117?style=for-the-badge&logo=windows&logoColor=38BDF8&labelColor=161b22" alt="Windows 11" />
-    <img src="https://img.shields.io/badge/TypeScript-Desktop%20App-0d1117?style=for-the-badge&logo=typescript&logoColor=38BDF8&labelColor=161b22" alt="TypeScript" />
+    <img src="docs/readme/badge-2.svg" alt="Windows 11" />
+    <img src="docs/readme/badge-3.svg" alt="TypeScript" />
   </p>
 
   <p>
-    <img src="https://skillicons.dev/icons?i=ts,js,powershell,html,css,nodejs" alt="Stack" />
+    <img src="docs/readme/stack.svg" alt="Stack" />
   </p>
 </div>
 
@@ -140,5 +140,5 @@ Les sources graphiques se trouvent dans `resources/brand` ; `npm run brand` gén
 <!-- ░░ FOOTER ░░ -->
 <div align="center">
   <br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:38BDF8,100:0d1117&height=80&section=footer" width="100%" />
+  <img src="docs/readme/wave-bas.svg" width="100%" />
 </div>
